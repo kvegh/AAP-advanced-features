@@ -31,12 +31,12 @@
 [submodule "CMDB-for-AAP"]
 	path = CMDB-for-AAP
 	url = https://github.com/kvegh/CMDB-for-AAP.git
-[submodule "RHEL-sniperpatching"]
-	path = RHEL-sniperpatching
-	url = https://github.com/kvegh/RHEL-sniperpatching.git
 [submodule "command-center-ng"]
 	path = command-center-ng
 	url = https://github.com/kvegh/command-center-ng.git
 [submodule "RHEL-ConfigAsCode"]
 	path = RHEL-ConfigAsCode
 	url = https://github.com/kvegh/RHEL-ConfigAsCode.git
+[submodule "RHEL-sniperpatching-rhel9"]
+	path = RHEL-sniperpatching-rhel9
+	url = https://github.com/kvegh/RHEL-sniperpatching-rhel9.git
