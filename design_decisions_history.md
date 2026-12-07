@@ -1889,3 +1889,20 @@ final verification and cleanup remain unfinished. Existing live source pins,
 AAP deployment main, consumers and guests are not changed by this publication.
 Complete formal review/APME, caller migration and live five-step acceptance
 remain pending; this is not a completed acceptance report.
+
+## 2026-12-07 CET — Sniper patching submodule renamed to RHEL-sniperpatching-rhel9
+
+Implementation `5a79788`. User decisions of 2026-12-07 (recorded in the project
+repository): the public repository `kvegh/RHEL-sniperpatching` was renamed to
+`kvegh/RHEL-sniperpatching-rhel9` and its lean rewrite integrated as 1.0.0 (user
+go-ahead 2026-12-07). The submodule follows: path and name
+`RHEL-sniperpatching-rhel9`, HTTPS URL `https://github.com/kvegh/RHEL-sniperpatching-rhel9.git`
+in `.gitmodules` (agent-side Git uses SSH), pinned to its main `8a89c38`. The README
+table row describes the new scope; a row lists `kvegh/RHEL-sniperpatching-rhel7`
+(workshop version, on hold, empty repository, not a submodule yet).
+
+Agent choice: `VERSION` stays 0.0.4, because it versions only the umbrella's shared
+source and submodules keep independent versions (README); earlier submodule pointer
+commits did not bump it either. Not changed: the README section on the archived
+AutoDeploy importer still lists the project ID `RHEL-sniperpatching` and its old
+workshop results; it documents the archived submodule.
