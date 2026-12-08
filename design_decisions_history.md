@@ -1,5 +1,11 @@
 # Design decisions history
 
+## intelligent-assistant submodule recorded at 0abbe1c (0.0.9) — 2026-12-08 06:26 CET
+
+User decision (2026-12-08 CET, in chat): the gitlink advances from the initial
+`00988e0` to `0abbe1c` ("Note the review pause until the AAP update"), which was
+already checked out and pushed. No other change.
+
 ## AIOps and Windows submodules without old archives (0.0.8) — 2026-12-08 06:25 CET
 
 User decision (2026-12-08 CET, in chat): the `archive/` folders of
