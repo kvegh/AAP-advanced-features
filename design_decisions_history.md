@@ -1,5 +1,18 @@
 # Design decisions history
 
+## Submodules follow the AutoDeploy rename (0.0.5) — 2026-12-08 05:51 CET
+
+User decision (2026-12-07 evening CET, approved in chat): AutoDeploy objects
+lose their NGNG names (prefix "AutoDeploy", label `autodeploy_aap`); the
+production and v35 objects were renamed in place on 2026-12-08 with the user's
+per-run approval. This commit advances only two gitlinks to their pushed
+rename commits: `disconnected-windows-patching` to `3b60eaa` and
+`RHEL-sniperpatching-rhel9` to `d974091`.
+Not advanced (agent choice): `AIOps_selfhealing_demo` — its checkout here
+holds uncommitted work of another chat (README, history); its rename commit
+`44acd7a` is pushed to its own repository and AAP syncs from there. All other
+gitlinks and the pre-existing local modifications stay unchanged.
+
 ## Record bounded model acceptance and normal retirement — 2026-11-10
 
 Implementation `04b368ce5439339a09e979c19ad46a4b08dd0cb7` advances only AutoDeploy to
