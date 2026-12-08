@@ -1,5 +1,13 @@
 # Design decisions history
 
+## AIOps submodule follows the AutoDeploy rename (0.0.6) — 2026-12-08 06:13 CET
+
+Completes 0.0.5: the gitlink `AIOps_selfhealing_demo` advances to `d50add1`,
+which contains the AutoDeploy rename commits (`52e57dd`, `900a78b`, `44acd7a`)
+and the other chat's host-role documentation, committed and pushed by that
+chat after coordination through the user. All other gitlinks and the
+pre-existing local modifications stay unchanged.
+
 ## Submodules follow the AutoDeploy rename (0.0.5) — 2026-12-08 05:51 CET
 
 User decision (2026-12-07 evening CET, approved in chat): AutoDeploy objects
