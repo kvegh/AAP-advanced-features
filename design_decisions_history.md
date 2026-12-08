@@ -1,5 +1,11 @@
 # Design decisions history
 
+## config_exceptions_ng is not rewritten — 2026-12-08 20:19 CET
+
+User decision (2026-12-08 CET, in chat): `config_exceptions_ng` is excluded
+from the lean-rewrite review of the use cases; it stays as it is. No code
+change.
+
 ## intelligent-assistant submodule recorded at 0abbe1c (0.0.9) — 2026-12-08 06:26 CET
 
 User decision (2026-12-08 CET, in chat): the gitlink advances from the initial
