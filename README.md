@@ -6,7 +6,7 @@ Application projects are separate repositories linked here as git submodules.
 This umbrella also owns the shared RHEL VM deployment playbook,
 [`playbooks/deploy_generic_linux_vm.yml`](playbooks/deploy_generic_linux_vm.yml),
 so projects can reuse one maintained creator. Its current source version is
-**0.0.6**, recorded in [`VERSION`](VERSION); submodules keep independent versions.
+**0.0.7**, recorded in [`VERSION`](VERSION); submodules keep independent versions.
 Actual environment settings and credentials remain in protected configuration.
 
 Start with the shared deployment [quick overview](TLDR.md) and
@@ -33,10 +33,10 @@ functionality.
 It also tracks Git repository backups and restore testing as important future
 recovery work.
 
-The [agreed recovery and deployment targets](aap_autodeploy_configascode/docs/recovery-and-use-case-targets.md)
+The [agreed recovery and deployment targets](https://github.com/kvegh/aap_autodeploy_configascode/blob/main/docs/recovery-and-use-case-targets.md) (archived old AutoDeploy)
 describe external-AAP recovery, independent versioned environments, retained
 older templates, self/remote CaC installation and use-case runtime destinations.
-Current tasks are listed in [AutoDeploy's backlog](aap_autodeploy_configascode/TODO.md)
+Current tasks are listed in [AutoDeploy's backlog](aap-autodeploy-configascode/TODO.md)
 and [Hactar's backlog](https://github.com/kvegh/hactarconfig/blob/main/TODO.md).
 The [Hactar recovery proof](https://github.com/kvegh/hactarconfig/blob/main/docs/recovery-proof.md)
 defines the full acceptance checks; agreed targets and successful CaC imports
@@ -176,7 +176,7 @@ provides a focused repair for IIS MIME mappings required to serve UUP payloads.
 | Submodule | Repository | Description |
 |---|---|---|
 | `Agent_generated_code_review/` | [Agent_generated_code_review](https://github.com/kvegh/Agent_generated_code_review) | Dedicated home for review rules for AI agent-generated Ansible code; rules to be formulated. |
-| `aap_autodeploy_configascode/` | [aap_autodeploy_configascode](https://github.com/kvegh/aap_autodeploy_configascode) | Automated AAP test instance deployment pipeline: golden image clone, DNS/cert/nginx, AAP install, config-as-code. |
+| `aap-autodeploy-configascode/` | [aap-autodeploy-configascode](https://github.com/kvegh/aap-autodeploy-configascode) | AutoDeploy: Hetzner server and hypervisor setup, AAP VM, DNS/certificate, AAP install, platform and base content configuration as code, use case deployment. Replaces the archived [aap_autodeploy_configascode](https://github.com/kvegh/aap_autodeploy_configascode) (read-only on GitHub). |
 | `AIOps_selfhealing_demo/` | [aiops-selfhealing-demo](https://github.com/kvegh/aiops-selfhealing-demo) | AIOps self-healing demo: Zabbix alerts → EDA → Claude CLI → MCP → AAP remediation, with environment-selectable website checks. |
 | `automation-orchestrator/` | [automation-orchestrator](https://github.com/kvegh/automation-orchestrator) | Automation Orchestrator deployment on OpenShift via OLM, with CloudNativePG and AAP OIDC/integration wiring. |
 | `ServiceNow-ITSM-Integration/` | [ServiceNow-ITSM-Integration](https://github.com/kvegh/ServiceNow-ITSM-Integration) | ServiceNow ITSM demo plan for incident management, catalog fulfillment, and CMDB reconciliation; implementation pending. |
@@ -227,7 +227,7 @@ entries together.
 The reusable `Cac_git_token_type` injects `CAC_GIT_TOKEN` for the private
 configuration fetch; it is separate from playbook SCM checkout and destination
 AAP API authentication.
-See the AutoDeploy [credential overview](aap_autodeploy_configascode/README.md).
+See the AutoDeploy [credential overview](https://github.com/kvegh/aap_autodeploy_configascode/blob/main/README.md) (archived old AutoDeploy).
 The AutoDeploy repository's CaC Vault credential also encrypts and decrypts its
 shared instance registry; no separate registry Vault credential is required.
 Its existing repository read token reads that registry too. The redundant
@@ -245,7 +245,7 @@ Replacing this temporary Git/YAML registry with a real CMDB is tracked as
 Beads `bead-wd-sc8`; product selection and migration require an agreed design.
 
 The seven project deployment Job Templates share
-[`deploy-cac-project.yml`](aap_autodeploy_configascode/deploy-cac-project.yml).
+[`deploy-cac-project.yml`](https://github.com/kvegh/aap_autodeploy_configascode/blob/main/deploy-cac-project.yml) (archived old AutoDeploy).
 Each template fixes its project ID and repository Git/Vault credentials. The
 playbook derives `<project-id>-secrets` and
 `vaults/cac/<project-id>-cac-vault.yml` from that ID; the platform base capture
@@ -279,14 +279,14 @@ authenticates directly from the source execution environment; missing or
 mismatched access stops before configuration changes. Repository access and
 destination API access remain separate credentials. An instance can also target
 itself through its own verified API. See
-[instance token storage](aap_autodeploy_configascode/docs/instance-token-store.md)
+[instance token storage](https://github.com/kvegh/aap_autodeploy_configascode/blob/main/docs/instance-token-store.md) (archived old AutoDeploy)
 for the encrypted records and token selection.
 
 Project captures declare their resource lists and any required service
 credentials. Imports update definitions without launching jobs; new EDA
 activations are disabled and existing activation states are preserved. The
 multi-project selector remains separate orchestration. See the
-[consolidation analysis](aap_autodeploy_configascode/docs/deployment-consolidation-analysis.md)
+[consolidation analysis](https://github.com/kvegh/aap_autodeploy_configascode/blob/main/docs/deployment-consolidation-analysis.md) (archived old AutoDeploy)
 for the reasons for sharing the implementation. Source validation and template
 installation do not establish a successful use-case import; deployment results
 are documented separately.

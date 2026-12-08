@@ -1,5 +1,24 @@
 # Design decisions history
 
+## AutoDeploy submodule replaced by the rewrite; old repository archived (0.0.7) — 2026-12-08 06:21 CET
+
+User decision (2026-12-08 CET, in chat): the old repository
+`kvegh/aap_autodeploy_configascode` (underscores) is set to archived on GitHub
+(read-only, history kept), and the umbrella uses the rewrite
+`kvegh/aap-autodeploy-configascode` (hyphens) instead. Why: the rewrite replaced
+the old code, but no archive decision had been recorded and the umbrella still
+pointed to the old repository. Alternative not chosen: copying the old code into
+an `archive/` folder of the new repository (the AIOps/Windows pattern), which
+would add old code to a clean repository.
+Change: submodule `aap_autodeploy_configascode` removed, submodule
+`aap-autodeploy-configascode` added (HTTPS URL in `.gitmodules`, pinned to
+`b442009`); README project row describes the rewrite; links into old documents
+now point to the archived repository on GitHub, the backlog link to the new
+`TODO.md`. Agent choice: older README prose about the old pipeline stays as
+history; a full README review is left for the after-rewrite review. Production
+AAP objects that still use the old repository (for example Job template 80 and
+Inventory 8) are unchanged; their cleanup is a separate decision.
+
 ## AIOps submodule follows the AutoDeploy rename (0.0.6) — 2026-12-08 06:13 CET
 
 Completes 0.0.5: the gitlink `AIOps_selfhealing_demo` advances to `d50add1`,
