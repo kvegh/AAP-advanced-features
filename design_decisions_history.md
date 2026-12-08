@@ -1,5 +1,12 @@
 # Design decisions history
 
+## AIOps and Windows submodules without old archives (0.0.8) — 2026-12-08 06:25 CET
+
+User decision (2026-12-08 CET, in chat): the `archive/` folders of
+aiops-selfhealing-demo (2.0.10, `90929b0`) and disconnected-windows-patching
+(2.3.4, `b4f311e`) were removed with `git rm`; the old code stays in their Git
+history. The two gitlinks advance to those commits.
+
 ## AutoDeploy submodule replaced by the rewrite; old repository archived (0.0.7) — 2026-12-08 06:21 CET
 
 User decision (2026-12-08 CET, in chat): the old repository
