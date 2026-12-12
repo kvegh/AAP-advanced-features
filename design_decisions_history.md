@@ -1,5 +1,14 @@
 # Design decisions history
 
+## 2026-12-12 (CET): AAP-ActiveDirectory as submodule, version 0.0.10
+
+User request 2026-12-12 (CET): add the Active Directory repository pair to
+the umbrella. Only the public `kvegh/AAP-ActiveDirectory` is added as a
+submodule (HTTPS URL for GitHub linking); its private
+`AAP-ActiveDirectory-secrets` stays out, like every other private -secrets
+repository, because this umbrella is public. Further AD decisions (no separate
+guest AAP, calling it from the Windows use case) are pending with the user.
+
 ## config_exceptions_ng is not rewritten — 2026-12-08 20:19 CET
 
 User decision (2026-12-08 CET, in chat): `config_exceptions_ng` is excluded

@@ -40,3 +40,6 @@
 [submodule "aap-autodeploy-configascode"]
 	path = aap-autodeploy-configascode
 	url = https://github.com/kvegh/aap-autodeploy-configascode.git
+[submodule "AAP-ActiveDirectory"]
+	path = AAP-ActiveDirectory
+	url = https://github.com/kvegh/AAP-ActiveDirectory.git
