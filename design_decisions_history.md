@@ -1,5 +1,23 @@
 # Design decisions history
 
+## 2026-12-13 (CET): Retain deferred review and security work in the owning TODO
+
+The user instructed a review of all unfinished Beads records, estimated
+importance/necessity, and transfer of deferred work into the appropriate
+project TODO before closing its old tracking record. Exact message times are
+unavailable. The existing TODO now retains all-project rotation/revocation
+(`bead-wd-8ee`, agent estimate 10/10), the Job Template count/consolidation
+review (`bead-wd-1kf`, 6/10), and the AAP least-privilege assessment
+(`bead-wd-tul9`, 7/10), including scope, constraints and acceptance direction.
+
+Known exposure categories remain explicit without protected identifiers or
+credential values; exact owning inputs stay in the approved private companions.
+The separate historical backup exposure remains with its owning backlog.
+Publication must be verified before closing transferred records. Closure means
+backlog tracking moved, not that the future review or rotation was performed.
+Active work and unanswered decisions remain in Beads. No code, version,
+submodule pointer, infrastructure or permission change is part of this update.
+
 ## 2026-12-12 (CET): AAP-ActiveDirectory as submodule, version 0.0.10
 
 User request 2026-12-12 (CET): add the Active Directory repository pair to

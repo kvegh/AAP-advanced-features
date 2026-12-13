@@ -158,13 +158,24 @@ Deferred work: capture the requirement now; implement it later.
 
 ## 9. Create a credential rotation mechanism — later
 
-- [ ] Design a mechanism to rotate credentials across the umbrella projects.
+- [ ] Design a mechanism to rotate/revoke credentials across all projects.
       Identify credential owners, dependent systems, and rotation triggers.
 - [ ] Define how replacement credentials are propagated and verified before
       retiring the old ones, including recovery if an update fails. Keep secrets
       protected throughout rotation.
 
+Retain the reported frontend-authentication, private repository-reader and
+model-service credential exposure categories explicitly. Resolve exact current
+identities and consumers from the owning projects' protected configuration;
+keep protected identifiers and all values in their private companions. The
+separate historical backup-credential exposure remains explicit in the Hactar
+backlog; a generic rotation proposal does not resolve that incident. Test new
+credentials and recovery before retiring old values; do not select a new
+credential source, service or framework through this TODO.
+
 Deferred work: define the scope and procedure before implementing rotation.
+Transferred from `bead-wd-8ee`; necessity **10/10** is the agent's estimate.
+Closing that tracking record after publication does not perform rotation.
 
 ## 10. Review all automation code for simplicity and reliable collection use
 
@@ -216,7 +227,9 @@ service or schedule is configured by this task.
 
 ## 12. Review the number of AAP Job Templates
 
-Tracked in Beads `bead-wd-1kf`; this section summarizes that open review.
+Deferred review retained here after the user-directed transfer from
+`bead-wd-1kf`; necessity **6/10** is the agent's estimate. The old task ID is a
+historical reference; this section supplies the requirement independently.
 
 The current number of Job Templates appears excessive. Review their purpose and
 usage per project, distinguishing operator entry points, workflow stages and
@@ -226,6 +239,17 @@ workflow dependencies and other references before recommending changes, and
 preserve required functionality, credential and permission boundaries, recovery
 paths and useful independently rerunnable stages. Document recommendations in
 the owning projects. The review is pending; this entry changes no AAP templates.
+
+## Deferred access-control review
+
+- [ ] **Assess AAP RBAC to limit breach impact — necessity 7/10.**
+  Review least privilege for organizations/teams, job templates, inventories,
+  credentials and administrative functions, including shared DNS-management
+  automation. Consider compromised user accounts, automation credentials and
+  exposed services. Start with an evidence-based proposal; consult the user
+  before choosing architecture or changing roles, ownership, credentials or
+  access. This is future planning from `bead-wd-tul9`, not a live audit or
+  permission change. The score is the agent's estimate.
 
 ## 13. Finish credentials for selected-instance use-case deployment
 

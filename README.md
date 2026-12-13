@@ -30,6 +30,11 @@ automation code review covering APME, CoP guidance, strict Ansible linting,
 readability, reliable collections, Ansible use, MCP access, necessary verification
 and opportunities to reduce runtime. Simplification and optimization must preserve
 functionality.
+
+Deferred credential rotation, Job Template consolidation review and access-control
+assessment are retained in that TODO independently of historical Beads records.
+Their user-directed transfer changes tracking only; it performs no review,
+credential rotation, permission change or deployed-object removal.
 It also tracks Git repository backups and restore testing as important future
 recovery work.
 
@@ -137,8 +142,8 @@ remains API-only. Production access and private MCP boundaries remain protected.
 The number of AAP Job Templates across projects needs review: identify obsolete
 or duplicate entries and opportunities to consolidate them while preserving
 required functionality and useful independent stages. This pending review is
-tracked as Beads `bead-wd-1kf`; see
-[the umbrella overview](TODO.md#12-review-the-number-of-aap-job-templates).
+retained in [the umbrella overview](TODO.md#12-review-the-number-of-aap-job-templates);
+`bead-wd-1kf` is its historical tracking reference.
 
 The Windows project now records successful targeted application synchronization,
 export, internal import, baseline installation and upgrades on both endnodes;
