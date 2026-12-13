@@ -18,6 +18,11 @@ backlog tracking moved, not that the future review or rotation was performed.
 Active work and unanswered decisions remain in Beads. No code, version,
 submodule pointer, infrastructure or permission change is part of this update.
 
+Documentation implementation `ddb1fc3ad6b57e230376b33a181a6bf06b44802d` was
+published to `main` and independently verified through fresh SSH remote read-back,
+recorded 2026-12-13 14:38:20 CET. This records repository transfer only; no
+credential rotation, access audit or template consolidation was executed.
+
 ## 2026-12-12 (CET): AAP-ActiveDirectory as submodule, version 0.0.10
 
 User request 2026-12-12 (CET): add the Active Directory repository pair to
