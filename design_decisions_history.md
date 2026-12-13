@@ -7,6 +7,9 @@ goal, essential constraint and finish check; leave unrelated sections unchanged.
 This documentation-only correction preserves deferred scope, private/Vault
 boundaries and the existing version.
 
+Documentation `8cbe30b6700cf0c2bcfe5a04e01037a4d0f4a198` was published to `main`;
+fresh SSH remote read-back verified the exact tip at 2026-12-13 14:43:02 CET.
+
 ## 2026-12-13 (CET): Retain deferred review and security work in the owning TODO
 
 The user instructed a review of all unfinished Beads records, estimated
